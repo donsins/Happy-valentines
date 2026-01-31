@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For My Valentine ❤️</title>
+
+<style>
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to bottom, #ff9a9e, #fad0c4);
+    color: #333;
+    text-align: center;
+  }
+
+  section {
+    padding: 80px 20px;
+  }
+
+  h1, h2 {
+    color: #ff2f68;
+  }
+
+  /* INTRO */
+  .intro {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .heart {
+    font-size: 4em;
+    animation: beat 1s infinite;
+  }
+
+  @keyframes beat {
+    0%,100% { transform: scale(1); }
+    50% { transform: scale(1.3); }
+  }
+
+  /* BUTTONS */
+  .buttons {
+    margin-top: 30px;
+  }
+
+  .buttons a {
+    display: inline-block;
+    background: #ff2f68;
+    color: white;
+    padding: 15px 25px;
+    margin: 10px;
+    border-radius: 30px;
+    font-size: 1em;
+    text-decoration: none;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    transition: transform 0.2s;
+  }
+
+  .buttons a:hover {
+    transform: scale(1.1);
+  }
+
+  /* LETTER */
+  .letter {
+    max-width: 700px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    font-size: 1.2em;
+    line-height: 1.6;
+  }
+
+  /* SLIDER */
+  .slider {
+    overflow: hidden;
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+  }
+
+  .slide-track {
+    display: flex;
+    width: calc(260px * 8);
+    animation: scroll 20s linear infinite;
+  }
+
+  .slide-track img {
+    width: 250px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-right: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  }
+
+  .slide-track:hover {
+    animation-play-state: paused;
+  }
+
+  @keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+
+  /* VIDEO */
+  video {
+    width: 90%;
+    max-width: 700px;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+  }
+
+  footer {
+    padding: 40px;
+    font-size: 1.1em;
+  }
+</style>
+</head>
+
+<body>
+
+<!-- HOME -->
+<section class="intro" id="home">
+  <div class="heart">❤️</div>
+  <h1>Happy Valentine’s Day</h1>
+  <h2>My Baby, My tangi</h2>
+  <p>Scroll through something special 💕</p>
+
+  <div class="buttons">
+    <a href="#photos">📸 Pictures</a>
+    <a href="#letter">💌 Letter</a>
+    <a href="#video">🎥 Video</a>
+  </div>
+</section>
+
+<!-- PHOTOS -->
+<section id="photos">
+  <h2>Our Memories 📸</h2>
+  <div class="slider">
+    <div class="slide-track">
+      <img src="image1.jpg">
+      <img src="image2.jpg">
+      <img src="image3.jpg">
+      <img src="image4.jpg">
+      <img src="image5.jpg">
+      <img src="image6.jpg">
+      <img src="image7.jpg">
+      <img src="image8.jpg">
+      <img src="image9.jpg">
+      <img src="image10.jpg">
+
+
+      <!-- duplicate for smooth loop -->
+      <img src="image1.jpg">
+      <img src="image2.jpg">
+      <img src="image3.jpg">
+      <img src="image4.jpg">
+      <img src="image5.jpg">
+      <img src="image6.jpg">
+      <img src="image7.jpg">
+      <img src="image8.jpg">
+      <img src="image9.jpg">
+      <img src="image10.jpg">
+    </div>
+  </div>
+  
+  <!-- LETTER -->
+<section id="letter">
+  <h2>A Letter For You 💌</h2>
+  <div class="letter">
+    My Tangi,My baby,My palagi<br><br>
+    Happy Valentine’s Day. I just want you to know how deeply grateful I am for you and for how I met you in such an unexpected way meeting you was the unexpected plot twist of my life. Meeting you became my favorite chapter, and I would do anything for my tangi, my palagi, my baby.
+
+You make my days brighter, my heart calmer, and my life better just by being in it. I am always here for you, no matter what happens. Loving you feels natural, safe, and real, and I’m thankful for every laugh, every moment, and every memory we share. Loving you has been my favorite thing ever, my tangi, and I hope you will be with me forever because you mean more to me than I can ever fully put into words.
+
+Baby, my tangi, my girlfriend thank you for being my pahinga, my savior, and thank you for listening to all my rants in life. You are my safe place in a world that can be so loud. With you, I feel loved and safe, and even the simplest moments feel special and meaningful.
+
+I will choose you, love you, and stand by you every single day. Always remember, I’m not giving up on us not on the hard days, not when things get heavy, and not when we don’t see eye to eye. I know it won’t always be easy, but love was never about perfection it’s about staying, choosing each other, and holding on through the highs and lows.
+    I love you always my palagi my tangi my baby my girlfriend ❤️
+  </div>
+
+
+
+<!-- VIDEO -->
+<section id="video">
+  <h2>A Video Just For You 🎥</h2>
+  <video controls>
+    <source src="video.mp4" type="video/mp4">
+  </video>
+
+  <div class="buttons">
+    <a href="#home">⬆ Back to Top</a>
+  </div>
+</section>
+
+<footer>
+  Made with ❤️ just for you
+</footer>
+
+</body>
+</html>
